@@ -20,7 +20,7 @@
     "./package.json": "./package.json"
   },
   "title": "CanvasXpress",
-  "version": "75.5.0",
+  "version": "75.6.0",
   "license": "SEE LICENSE IN LICENSE",
   "files": [
     "src",

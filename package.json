@@ -17,10 +17,11 @@
       "default": "./src/canvasXpress.js"
     },
     "./style": "./src/canvasXpress.css",
+    "./src/*": "./src/*",
     "./package.json": "./package.json"
   },
   "title": "CanvasXpress",
-  "version": "76.3.0",
+  "version": "76.4.0",
   "license": "SEE LICENSE IN LICENSE",
   "files": [
     "src",
